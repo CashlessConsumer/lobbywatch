@@ -7,6 +7,7 @@ Design language: shared gazette/ledger skin (SROTrac is the reference; css/style
 Run: python3 scripts/build.py
 """
 import csv
+import hashlib
 import html
 import json
 import time
@@ -16,6 +17,42 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
+
+
+def _asset_hash(*names):
+    """Cache-bust token that changes only when the referenced assets change."""
+    h = hashlib.sha1()
+    for n in names:
+        try:
+            h.update((ROOT / n).read_bytes())
+        except OSError:
+            h.update(n.encode())
+    return h.hexdigest()[:10]
+
+
+def _latest_data_date():
+    """Newest verification date (as_of) in consultations.csv, clamped to today.
+
+    Content-derived, so an unchanged ledger rebuilds byte-identically.
+    """
+    latest = ""
+    try:
+        with open(DATA / "consultations.csv", newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                v = (row.get("as_of") or "").strip()[:10]
+                try:
+                    datetime.strptime(v, "%Y-%m-%d")
+                except ValueError:
+                    continue
+                latest = max(latest, v)
+    except OSError:
+        pass
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return min(latest or today, today)
+
+
+ASSET_V = _asset_hash("css/style.css", "js/main.js", "js/search.js")
+
 BASE = "https://lobbywatch.cashlessconsumer.in"
 BRAND = "LobbyWatch"
 TAGLINE = "A CashlessConsumer Register"
@@ -76,7 +113,7 @@ def fmt_date(d):
 
 
 def page(title, active, body, desc=None, extra_head=""):
-    v = time.strftime("%Y%m%d%H%M")
+    v = ASSET_V
     nav = ""
     for href, label in NAV:
         cls = ' class="active"' if href == active else ""
@@ -623,7 +660,6 @@ def strip_html(h):
 
 def write_agent_files(pages, stats):
     import json as _json, re as _re
-    built = time.strftime("%Y-%m-%d %H:%M UTC")
     case_lines = "\n".join(
         f"- [Case file]({BASE}/{fname}): per-consultation anatomy — timeline, feedback scorecard, watchpoints."
         for fname, _ in pages if fname.startswith("consultation-"))
@@ -658,8 +694,6 @@ Base URL: {BASE}
 ## House rule
 No insinuation without a paper trail — access and influence are documented through
 published comments, RTI replies, minutes and appointment orders, not vibes.
-
-Built {built}.
 """
     (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
     full = [llms]
@@ -669,7 +703,7 @@ Built {built}.
 
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    today = time.strftime("%Y-%m-%d")
+    today = _latest_data_date()
     for fname, _ in pages:
         sitemap.append(f"<url><loc>{BASE}/{fname}</loc><lastmod>{today}</lastmod></url>")
     blog_dir = ROOT / "blog"
@@ -746,7 +780,7 @@ def write_og():
 SEARCH_STYLE = '<style>.search-page input{width:100%;font:inherit;font-size:1.15rem;padding:.6em .8em;border:1px solid #b9b9c4;background:#fff;border-radius:4px;margin:.6em 0 1em}.search-page input:focus{outline:2px solid #1d4ed8;outline-offset:1px}.ss-layer{margin:1.2em 0}.ss-layer h2{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#44454f;margin:0 0 .5em}.ss-count{font-family:monospace;background:#e3e6f8;border-radius:3px;padding:0 .4em;margin-left:.4em}.ss-hit{margin:.55em 0;display:flex;flex-direction:column}.ss-hit a{font-weight:600}.ss-desc{color:#44454f}.ss-snip{color:#5a5b66;font-size:.9em}.ss-mute{color:#5a5b66}</style>'
 PAGE_BODY = '<section class="wrap search-page"><h1>Search the stack</h1><p>One query across the sousveillance stack: rule-writers (RegTrac), rule-borrowers (SROTrac), rule-buyers (LobbyWatch). Press <kbd>/</kbd> to focus.</p><input id="stack-search-input" type="search" autocomplete="off" autofocus placeholder="e.g. UPI, NBFC, IBBI, revolving door, consultation"><div id="stack-search-status" aria-live="polite"></div><div id="stack-search-results"></div></section>'
 LAYER_CFG = '{"key":"regtrac","label":"RegTrac \\u2014 rule-writers","base":"https://regtrac.cashlessconsumer.in/"},{"key":"srotrac","label":"SROTrac \\u2014 rule-borrowers","base":"https://srotrac.cashlessconsumer.in/"},{"key":"lobbywatch","label":"LobbyWatch \\u2014 rule-buyers","base":"https://lobbywatch.cashlessconsumer.in/","self":true}'
-BUILD_TS = '202609270742'
+BUILD_TS = ASSET_V
 
 
 HOME_LD = ('<script type="application/ld+json">' + json.dumps({

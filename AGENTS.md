@@ -20,6 +20,7 @@ Layer 3 (rule-buyers) of the sousveillance stack: RegTrac (rule-writers, `Projec
 - Deploy = push to `main` (GitHub Actions → Pages). Live: https://lobbywatch.cashlessconsumer.in (CNAME added 2026-09-26 on Netlify DNS; HTTP live, HTTPS cert provisioning — see Live status).
 - `tests/test_live.py [--base URL]` is the post-deploy smoke test (defaults to custom domain, falls back to GH Pages URL).
 - duckdb ≥1.4: explicit column types in CREATE TABLE (build.py emits VARCHAR).
+- **Deterministic builds (2026-11-30):** the asset `?v=` token is a content hash of `css/style.css`+`js/main.js`+`js/search.js`, sitemap `lastmod` is the newest `as_of` in `data/consultations.csv` (clamped to today), the feed's `lastBuildDate` is the newest post date, and llms.txt carries no build stamp. An unchanged ledger rebuilds byte-identically. `scripts/refresh.sh` is the single refresh path — the daily agent (`8de7b8fb`) calls the script, never the build steps — and it writes a gitignored `.last_refresh` marker that the freshness watchdog (`85e22e77`) reads.
 - Per-rule: explicit absolute output paths for any CLI that writes files; `agent-browser screenshot` takes `--full`, not `--full-page`.
 
 ## Pipeline (parity with RegTrac/SROTrac, 2026-09-27)

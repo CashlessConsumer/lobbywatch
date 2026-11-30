@@ -156,6 +156,21 @@ def index_page(posts):
     return page(BLOG_TITLE, "blog/index.html", body, extra_head=ARCHIVE_CSS)
 
 
+def _feed_build_date(posts):
+    """Newest post date (RFC 822) — content-derived, so an unchanged feed is byte-identical."""
+    latest = ""
+    for p in posts:
+        d = (p.get("date") or "")[:10]
+        try:
+            datetime.strptime(d, "%Y-%m-%d")
+        except ValueError:
+            continue
+        latest = max(latest, d)
+    if not latest:
+        return ""
+    return datetime.strptime(latest, "%Y-%m-%d").strftime("%a, %d %b %Y 00:00:00 +0000")
+
+
 def rss(posts):
     items = ""
     for p in posts[:20]:
@@ -174,7 +189,7 @@ def rss(posts):
   <link>{SITE}/blog/</link>
   <description>{FEED_DESC}</description>
   <language>en-in</language>
-  <lastBuildDate>{datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")}</lastBuildDate>{items}
+  <lastBuildDate>{_feed_build_date(posts)}</lastBuildDate>{items}
 </channel></rss>
 '''
 
