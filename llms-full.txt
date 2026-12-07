@@ -21,7 +21,7 @@ Base URL: https://lobbywatch.cashlessconsumer.in
 
 ## Quick facts
 - Consultation desks tracked: 6
-- Consultations tracked: 24
+- Consultations tracked: 28
 - Interests registered: 21
 - Documented door moves: 32
 
@@ -42,8 +42,8 @@ Layer 3 · rule-buyers · the sousveillance stack
  watching the watchers, room three 
 
  6 consultation desks 
- 24 consultations tracked 
- 7 open for comments 
+ 28 consultations tracked 
+ 8 open for comments 
  21 interests registered 
  32 documented door moves 
 
@@ -92,7 +92,7 @@ the rule-writer. Stance per desk, as verified on the regulator's own site.
 when comments are secret, you cannot tell whether a rule was rewritten for the industry
 that asked — or tested against the public that pays. RBI's 2022 Charges-in-Payment-Systems
 paper drew submissions from every major industry body; none were published, and the
-commenters had to self-publish. A rule made in a closed room still lands on your bill. Live consultations 2026-12-16 Consultation Paper: Early Pay Out (EPO) of funds for Farmer Producer Organisations (FPOs) in agri commodity derivatives SEBI 2026-12-14 Draft Amendment Directions: Preventive Safeguards for Electronic Banking Transactions (EBTs), amending the Responsible Business Conduct Directions for seven bank classes (Stop Switch, customer-set limits, Trusted Person Mechanism) RBI 2026-12-11 Consultation Paper: proposal to remove the Additional Disclosure Framework for FPIs (incl. ODI subscriber disclosures) SEBI 2026-12-11 Consultation Paper: Strengthening the Governance of Market Infrastructure Institutions (MD tenure cap, PID age limit, AMFI seat at ARCL) SEBI 2026-11-30 Consultation Paper: Offering 'Model Portfolio' by Research Entities in the IFSC IFSCA 2026-11-30 Consultation Paper: Guidelines for engaging Financial Solicitation Professionals (FSPs), with draft circular IFSCA 2026-11-23 Exposure Draft: IRDAI (Subsidiary Instructions and Consultative Committees) Regulations, 2026 IRDAI The full consultation ledger → The revolving door, on the record 2026-09-16 N.S. Vishwanathan → Finance Industry Development Council (FIDC — NBFC SRO) Reserve Bank of India 2026-07-05 Debasish Panda → Bandhan Bank Ltd Insurance Regulatory and Development Authority of India 2026-06-01 Ashwani Bhatia → ICICI Bank Ltd Securities and Exchange Board of India 2026-02-25 Ajay Tyagi → PRISM (Oravel Stays Ltd, Oyo parent) Securities and Exchange Board of India 2026-01-29 G. Mahalingam (Gurumoorthy Mahalingam) → Life Insurance Corporation of India Securities and Exchange Board of India 2025-12-19 B.P. Kanungo → IIFL Finance Ltd Reserve Bank of India The full door ledger →
+commenters had to self-publish. A rule made in a closed room still lands on your bill. Live consultations 2026-12-28 Draft RBI (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026 (Rs25 lakh to Rs50 lakh from 1 Apr 2027; one-stage Competent Authority) RBI 2026-12-26 Consultation Paper: change in the definition of 'Re-invoicing' in the GRCTC Framework (own-account buy/sell instead of financing) IFSCA 2026-12-25 Draft RBI (Commercial Banks and Small Finance Banks – Framework for Issuance of Bonds) Directions, 2026 (general-purpose bonds, LTBs five-year minimum) RBI 2026-12-24 Draft Amendment Directions: NBFC (Acceptance of Public Deposits) and HFC Fourth Amendment — maturity intimation and interest on premature repayment (one instrument covering both classes) RBI 2026-12-16 Consultation Paper: Early Pay Out (EPO) of funds for Farmer Producer Organisations (FPOs) in agri commodity derivatives SEBI 2026-12-14 Draft Amendment Directions: Preventive Safeguards for Electronic Banking Transactions (EBTs), amending the Responsible Business Conduct Directions for seven bank classes (Stop Switch, customer-set limits, Trusted Person Mechanism) RBI 2026-12-11 Consultation Paper: proposal to remove the Additional Disclosure Framework for FPIs (incl. ODI subscriber disclosures) SEBI 2026-12-11 Consultation Paper: Strengthening the Governance of Market Infrastructure Institutions (MD tenure cap, PID age limit, AMFI seat at ARCL) SEBI The full consultation ledger → The revolving door, on the record 2026-09-16 N.S. Vishwanathan → Finance Industry Development Council (FIDC — NBFC SRO) Reserve Bank of India 2026-07-05 Debasish Panda → Bandhan Bank Ltd Insurance Regulatory and Development Authority of India 2026-06-01 Ashwani Bhatia → ICICI Bank Ltd Securities and Exchange Board of India 2026-02-25 Ajay Tyagi → PRISM (Oravel Stays Ltd, Oyo parent) Securities and Exchange Board of India 2026-01-29 G. Mahalingam (Gurumoorthy Mahalingam) → Life Insurance Corporation of India Securities and Exchange Board of India 2025-12-19 B.P. Kanungo → IIFL Finance Ltd Reserve Bank of India The full door ledger →
 
 ## consultations.html
 
@@ -101,7 +101,7 @@ the consultation ledger
  Consultation papers of India's financial regulators — with the one fact
 that decides whether a consultation means anything: were the comments
 published? 
- ibbi 2 ifsca 2 irdai 3 pfrda 1 rbi 5 sebi 11 
+ ibbi 2 ifsca 3 irdai 3 pfrda 1 rbi 8 sebi 11 
 
  all 
  live 
@@ -111,6 +111,41 @@ published?
  comments: unknown 
 
  Opened Closed Consultation Desk Status Comments published? 
+
+ 04 Dec 2026 
+ 26 Dec 2026 
+ Consultation Paper: change in the definition of 'Re-invoicing' in the GRCTC Framework (own-account buy/sell instead of financing) Consultation dated 4 Dec 2026 (e-File No. IFSCA/24/2024-Banking) proposes replacing Clause 13(1)(h) of the GRCTC Framework (4 Apr 2025): the GRCTC buys from the seller and sells to the buyer on its own account for a Service Recipient, issuing a fresh invoice, aligned to the "commodity" definition in S.O. 6195(E) and S.O. 6196(E) dated 13 Nov 2026. Comments by 26 Dec 2026 by email in MS Word/Excel. Official PDF surfaced via CorpLawUpdates; IFSCA served an HTML shell rather than the file at the 7 Dec fetch, so the paper text is not archived in-repo. 
+ IFSCA 
+ live 
+ unknown source 
+
+ 04 Dec 2026 
+ 25 Dec 2026 
+ Draft RBI (Commercial Banks and Small Finance Banks – Framework for Issuance of Bonds) Directions, 2026 (general-purpose bonds, LTBs five-year minimum) PR 1654 (4 Dec 2026), following the Dec 4 Statement on Developmental and Regulatory Policies: general-purpose rupee bonds, original maturity over one year, overall cap 25% of Tier 1 capital (as of prior 31 Mar), LTBs outside the cap; bonds unsecured without deposit-insurance cover, SLR-exempt, CRR 3 points below NDTL, QIB-only; LTB minimum maturity cut 7 to 5 years; effective 1 Apr 2027. Comments by 25 Dec 2026 via Connect 2 Regulate or email. 
+ RBI 
+ live 
+ unknown source 
+
+ 02 Dec 2026 
+ 24 Dec 2026 
+ Draft Amendment Directions: NBFC (Acceptance of Public Deposits) and HFC Fourth Amendment — maturity intimation and interest on premature repayment (one instrument covering both classes) ("PR 1627 (2 Dec 2026): draft RBI (NBFCs – Acceptance of Public Deposits) Amendment Directions, 2026 and RBI (Housing Finance Companies) Fourth Amendment Directions, 2026; comments by 24 Dec 2026 via Connect 2 Regulate or post/email to DoR (SIG-NBFCs); both drafts effective 1 Apr 2027 if finalised. Draft text (RBI Ids 5236/5237): paragraph 22 replaced to make maturity intimation at least 14 days ahead an NBFC obligation, with maturity instructions taken at acceptance/renewal and changeable any time during the term; absent an instruction, maturity proceeds go to the depositor's designated bank account, and account details for existing deposits collected within six months; paragraph 35 proviso adds contracted-rate interest to date of repayment (death cases); paragraph 40 sets premature-repayment rates — no interest within three months, up to 4% p.a. after three months but before six months for individual depositors (none for other depositors), and 1 point below the applicable rate after six months. The HFC amendment substitutes paragraph 93 to apply NBFC paragraph 40 to HFCs and deletes two notes (paras 91, 94). No email address published in the PR; use Connect 2 Regulate.",) 
+ RBI 
+ live 
+ unknown source 
+
+ 02 Dec 2026 
+ 28 Dec 2026 
+ Draft RBI (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026 (Rs25 lakh to Rs50 lakh from 1 Apr 2027; one-stage Competent Authority) PR 1629 (2 Dec 2026): comments by 28 Dec 2026 via Connect 2 Regulate or email (subject line per PR para 5). Threshold Rs25 lakh unchanged since 1999; RBI data cited: accounts below Rs50 lakh about 30% of wilful-default cases by number but about 0.6% of outstanding liabilities. Two-stage Identification/Review Committees replaced by one Competent Authority with natural-justice safeguards; Special Committee of the Board reviews material cases. Final Directions will be issued RE-wise after feedback (PR para 4). Applies to commercial banks except SFBs, LABs, payments banks, RRBs; other REs to follow after feedback. 
+ RBI 
+ live 
+ unknown source 
+
+ 26 Nov 2026 
+ 11 Dec 2026 
+ Consultation Paper: Strengthening the Governance of Market Infrastructure Institutions (MD tenure cap, PID age limit, AMFI seat at ARCL) Issued 26 Nov 2026 per SEBI PR 77/2026 (27 Nov 2026). Third in the MII-governance chain (June 2025 paper; 9 Sept 2026 paper on board director eligibility and KMP qualifications, per CorpLawUpdates). Proposes a 12-year lifetime cap on MDs across all MIIs, PID maximum age cut 75 to 70 with a two-term limit, and an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd. SEBI PR 77/2026 (27 Nov 2026) clarified that the paper proposes no change to the 65-year MD age cap — reports said otherwise; MD proposals concern term/tenure only. 
+ SEBI 
+ live 
+ unknown source 
 
  25 Nov 2026 
  16 Dec 2026 
@@ -133,25 +168,18 @@ published?
  live 
  unknown source 
 
- 20 Nov 2026 
- 11 Dec 2026 
- Consultation Paper: Strengthening the Governance of Market Infrastructure Institutions (MD tenure cap, PID age limit, AMFI seat at ARCL) Third in the MII-governance chain (June 2025 paper; 9 Sept 2026 paper on board director eligibility and KMP qualifications, per CorpLawUpdates). Proposes a 12-year lifetime cap on MDs across all MIIs, PID maximum age cut 75 to 70 with a two-term limit, and an ex officio AMFI CEO board seat at AMC Repo Clearing Ltd. SEBI PR 77/2026 (27 Nov 2026) clarified that the paper proposes no change to the 65-year MD age cap — reports said otherwise; MD proposals concern term/tenure only. 
- SEBI 
- live 
+ 09 Nov 2026 
+ 30 Nov 2026 
+ Consultation Paper: Offering 'Model Portfolio' by Research Entities in the IFSC Clarifies research recommendations under CMI Regulations 2025 to include model portfolios (weighted baskets); broker-dealers and others would register as research entities to offer them. Proposal follows industry representations (Business Standard, 9 Nov 2026). Comments due 30 Nov 2026; comment publication not specified; Window closed on its stated deadline 30 Nov 2026; IFSCA comment publication and outcome not verified at the 7 Dec check. 
+ IFSCA 
+ closed 
  unknown source 
 
  09 Nov 2026 
  30 Nov 2026 
- Consultation Paper: Offering 'Model Portfolio' by Research Entities in the IFSC Clarifies research recommendations under CMI Regulations 2025 to include model portfolios (weighted baskets); broker-dealers and others would register as research entities to offer them. Proposal follows industry representations (Business Standard, 9 Nov 2026). Comments due 30 Nov 2026; comment publication not specified. 
+ Consultation Paper: Guidelines for engaging Financial Solicitation Professionals (FSPs), with draft circular Disclosure-based framework for outside individuals soliciting on behalf of regulated FIs in GIFT IFSC, with a public FSP list proposed; draft circular at Annexure A. Comments due 30 Nov 2026 to named IFSCA officers per the paper; comment publication not specified. Window closed on its stated deadline 30 Nov 2026; IFSCA comment publication and outcome not verified at the 7 Dec check. 
  IFSCA 
- live 
- unknown source 
-
- 09 Nov 2026 
- 30 Nov 2026 
- Consultation Paper: Guidelines for engaging Financial Solicitation Professionals (FSPs), with draft circular Disclosure-based framework for outside individuals soliciting on behalf of regulated FIs in GIFT IFSC, with a public FSP list proposed; draft circular at Annexure A. Comments due 30 Nov 2026 to named IFSCA officers per the paper; comment publication not specified. 
- IFSCA 
- live 
+ closed 
  unknown source 
 
  06 Nov 2026 
@@ -170,9 +198,9 @@ published?
 
  03 Nov 2026 
  23 Nov 2026 
- Exposure Draft: IRDAI (Subsidiary Instructions and Consultative Committees) Regulations, 2026 Exposure draft dated 3 Nov 2026 operationalises SBSR Act sections 114B/114C; comments by email to named IRDAI officials by 23 Nov 2026. Split from the June 2026 regulation-making draft (irdai-regmaking-2026). FLAG: IRDAI's own exposure-drafts page did not list this draft as of 2026-11-09 (latest entry 31-07-2026); rechecked 2026-11-16 still missing; rechecked 2026-11-23 the page's document portlet rendered 'temporarily unavailable' — IRDAI-hosted document URL remains unverified. Window closes 2026-11-23. 
+ Exposure Draft: IRDAI (Subsidiary Instructions and Consultative Committees) Regulations, 2026 Exposure draft dated 3 Nov 2026 operationalises SBSR Act sections 114B/114C; comments by email to named IRDAI officials by 23 Nov 2026. Split from the June 2026 regulation-making draft (irdai-regmaking-2026). FLAG: IRDAI's own exposure-drafts page did not list this draft as of 2026-11-09 (latest entry 31-07-2026); rechecked 2026-11-16 still missing; rechecked 2026-11-23 the page's document portlet rendered 'temporarily unavailable' — IRDAI-hosted document URL remains unverified. Window closes 2026-11-23; Window closed on schedule 23 Nov 2026; notification and comment publication not verified at the 7 Dec check. 
  IRDAI 
- live 
+ closed 
  unknown source 
 
  22 Oct 2026 
@@ -205,7 +233,7 @@ published?
 
  12 Sep 2026 
  03 Oct 2026 
- Consultation Paper on Review of Closing Auction Session, Market Timings and Settlement Methodologies for Derivative Contracts SEBI's verified account reported 20,000 comments by 19:00 IST on the final submission day, 3 Oct 2026. Submissions and the regulator's response remain to be tracked. 
+ Consultation Paper on Review of Closing Auction Session, Market Timings and Settlement Methodologies for Derivative Contracts SEBI's verified account reported 20,000 comments by 19:00 IST on the final submission day, 3 Oct 2026. Revised framework took effect 7 Dec 2026: regular trading in CAS-eligible stocks runs to 3:30 pm, closing auction shortened 20 to 10 minutes (3:30-3:40 pm), stock and index derivatives trade to 3:45 pm except expiring index contracts (3:30 pm), and expiry settlement uses the 3:00-3:30 pm VWAP rather than the auction closing price (SEBI circular dated 15 Oct 2026; ET, 4 Dec 2026). Rationale for rejection of comments not located on SEBI's report page at the 7 Dec check. 
  SEBI 
  closed 
  yes source 
@@ -691,7 +719,7 @@ three — the rule-buyers.
  What is in the register today 
 
  consultation desks scored 6 
- consultations tracked 24 
+ consultations tracked 28 
  interests registered 21 
  documented door moves 32 
 

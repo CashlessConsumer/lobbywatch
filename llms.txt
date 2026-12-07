@@ -21,7 +21,7 @@ Base URL: https://lobbywatch.cashlessconsumer.in
 
 ## Quick facts
 - Consultation desks tracked: 6
-- Consultations tracked: 24
+- Consultations tracked: 28
 - Interests registered: 21
 - Documented door moves: 32
 
