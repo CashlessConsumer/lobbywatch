@@ -75,7 +75,7 @@ NAV = [
 ]
 
 
-FORTY = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex">\n<title>Page not found — LobbyWatch</title>\n<style>body{{margin:0;background:#ededf0;color:#1c1d22;font-family:Georgia,\'Times New Roman\',serif;display:flex;min-height:100vh;align-items:center;justify-content:center}}main{{max-width:34rem;padding:2rem;text-align:center}}.kicker{{font-family:\'IBM Plex Mono\',monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#1d4ed8}}h1{{font-size:2rem;margin:.4rem 0 .8rem}}p{{line-height:1.6;color:#44454f}}a{{color:#1d4ed8}}</style>\n</head>\n<body><main>\n<div class="kicker">LOBBY WATCH · a cashlessconsumer register</div>\n<h1>Page not found</h1>\n<p>The ledger has no page at this address. Start from the <a href="/">register</a> or search the full sousveillance stack at <a href="/search.html">/search</a>.</p>\n</main></body>\n</html>\n'
+FORTY = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex">\n<title>Page not found — LobbyWatch</title>\n<style>body{{margin:0;background:#ededf0;color:#1c1d22;font-family:Georgia,\'Times New Roman\',serif;display:flex;min-height:100vh;align-items:center;justify-content:center}}main{{max-width:34rem;padding:2rem;text-align:center}}.kicker{{font-family:\'IBM Plex Mono\',monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#1d4ed8}}h1{{font-size:2rem;margin:.4rem 0 .8rem}}p{{line-height:1.6;color:#44454f}}a{{color:#1d4ed8}}</style>\n</head>\n<body><main>\n<div class="kicker">LOBBY WATCH · a cashlessconsumer register</div>\n<h1>Page not found</h1>\n<p>The ledger has no page at this address. Start from the <a href="/">register</a> or search the full sousveillance stack at <a href="/search.html">/search</a>.</p>\n<p style=\"font-size:.78rem;color:#777;\">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>\n</main><script data-goatcounter=\"https://ocitwo.hen-economy.ts.net/lobbywatch/count\" async src=\"https://ocitwo.hen-economy.ts.net/lobbywatch/count.js\"></script></body>\n</html>\n'
 
 
 def esc(s):
@@ -168,9 +168,11 @@ def page(title, active, body, desc=None, extra_head=""):
     <p><a href="https://cashlessconsumer.in">cashlessconsumer.in</a> · data &amp; code: <a href="{GITHUB}">GitHub</a> · <a href="/about.html">methodology</a> · <a href="/llms.txt">llms.txt</a></p>
     <p><strong>Data: CC BY 4.0</strong> — copy, remix and republish with attribution to LobbyWatch / CashlessConsumer. Code: MIT.</p>
     <p class="colophon">No insinuation without a paper trail — access and influence are documented through published comments, RTI replies, minutes and appointment orders, not vibes.</p>
+    <p class="colophon">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
   </div>
 </footer>
 <script src="/js/main.js?v={v}"></script>
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/lobbywatch/count" async src="https://ocitwo.hen-economy.ts.net/lobbywatch/count.js"></script>
 </body>
 </html>"""
 

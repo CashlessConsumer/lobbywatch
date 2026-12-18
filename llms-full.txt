@@ -792,7 +792,8 @@ Page not found — LobbyWatch
 
  LOBBY WATCH · a cashlessconsumer register 
  Page not found 
- The ledger has no page at this address. Start from the register or search the full sousveillance stack at /search .
+ The ledger has no page at this address. Start from the register or search the full sousveillance stack at /search . 
+ Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.
 
 ## search.html
 
@@ -815,7 +816,8 @@ Search the stack — LobbyWatch — LobbyWatch
  Layer 3 of the sousveillance stack: RegTrac (rule-writers) · SROTrac (rule-borrowers) · LobbyWatch (rule-buyers). 
  cashlessconsumer.in · data & code: GitHub · methodology · llms.txt 
  Data: CC BY 4.0 — copy, remix and republish with attribution to LobbyWatch / CashlessConsumer. Code: MIT. 
- No insinuation without a paper trail — access and influence are documented through published comments, RTI replies, minutes and appointment orders, not vibes.
+ No insinuation without a paper trail — access and influence are documented through published comments, RTI replies, minutes and appointment orders, not vibes. 
+ Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.
 
 ## consultation-rbi-exim-fema-2026.html
 
